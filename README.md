@@ -22,4 +22,4 @@ monitor-macroeconomico-bcb/
 │   └── analise.py      # Cálculo de inflação acumulada e juro real
 ├── app.py              # Dashboard interativo (Streamlit)
 ├── requirements.txt    # Dependências do projeto
-└── README.md           # Documentação do repositório
+└── README.md           # Documentação do repositório   
